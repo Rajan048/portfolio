@@ -28,7 +28,7 @@ const Education = () => {
   ];
 
   const achievements = [
-  "Solved 300+ DSA problems across multiple platforms, mastering Trees, Graphs, DP, and Greedy algorithms",
+  "Solved 600+ DSA problems across multiple platforms, mastering Trees, Graphs, DP, and Greedy algorithms",
   "Architected and deployed full-stack applications focusing on scalability, performance, and user experience",
   "Integrated AI and automation into web applications, reducing manual effort and improving efficiency",
   "Actively contributed to building a strong coding culture by mentoring and leading technical communities"
