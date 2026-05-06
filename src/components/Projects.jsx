@@ -10,7 +10,7 @@ const Projects = () => {
       description: "A full-stack travel accommodation platform inspired by Airbnb that enables users to explore destinations, view detailed property listings, and book stays seamlessly. The platform features secure user authentication, interactive maps for location-based discovery, dynamic pricing, and a responsive UI. Wanderlust focuses on delivering a smooth booking experience while ensuring scalability, performance, and real-world usability.",
       tech: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "MongoDB", "Cloudinary"],
       image: "/images/wanderlust-preview.png",
-      liveLink: "https://wander-5zmj.onrender.com",
+      liveLink: "https://github.com/Rajan048/wander",
       highlights: [
         "User authentication and role-based access control",
         "Interactive map-based property discovery",
