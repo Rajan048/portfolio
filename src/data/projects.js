@@ -6,7 +6,7 @@ export const projects = [
   {
     slug: 'wanderlust',
     number: '01',
-    title: 'Nestora – Travel & Stay Booking Platform',
+    title: 'Nestora - Travel & Stay Booking Platform',
     shortName: 'Nestora',
     tagline: 'Discover destinations, explore property listings, and book stays in one full-stack platform.',
     category: 'Full-Stack Web Application',
