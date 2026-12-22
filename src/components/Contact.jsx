@@ -40,7 +40,7 @@ const Contact = () => {
     });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus({ submitting: true, submitted: false, error: null });
 
@@ -48,38 +48,56 @@ const Contact = () => {
     const now = new Date();
     const formattedDate = now.toISOString().replace('T', ' ').substring(0, 19);
 
-    // EmailJS configuration
+    // EmailJS configuration (set these in .env.local / deployment env)
     const serviceId = import.meta.env.VITE_SERVICE_ID;
     const templateId = import.meta.env.VITE_TEMPLATE_ID;
     const publicKey = import.meta.env.VITE_PUBLIC_KEY;
 
-    // Initialize EmailJS with your public key
-    emailjs.init(publicKey);
+    if (!serviceId || !templateId || !publicKey) {
+      console.error('EmailJS config missing', {
+        hasServiceId: Boolean(serviceId),
+        hasTemplateId: Boolean(templateId),
+        hasPublicKey: Boolean(publicKey),
+      });
+      setStatus({
+        submitting: false,
+        submitted: false,
+        error:
+          'Contact form is not configured yet. Please email me directly at rajansaini0002@gmail.com.',
+      });
+      return;
+    }
 
     // Prepare form data for EmailJS
     const templateParams = {
       from_name: formData.name,
       from_email: formData.email,
+      reply_to: formData.email,
       message: formData.message,
       to_email: 'rajansaini0002@gmail.com',
       date_time: formattedDate,
-      user_login: 'rajansaini'
+      user_login: 'rajansaini',
     };
 
-    emailjs.send(serviceId, templateId, templateParams)
-      .then((response) => {
-        console.log('Email sent successfully:', response);
-        setStatus({ submitting: false, submitted: true, error: null });
-        setFormData({ name: '', email: '', message: '' });
-
-        setTimeout(() => {
-          setStatus(prev => ({ ...prev, submitted: false }));
-        }, 5000);
-      })
-      .catch((error) => {
-        console.error('Failed to send email:', error);
-        setStatus({ submitting: false, submitted: false, error: 'Failed to send message. Please try again.' });
+    try {
+      const response = await emailjs.send(serviceId, templateId, templateParams, {
+        publicKey,
       });
+      console.log('Email sent successfully:', response);
+      setStatus({ submitting: false, submitted: true, error: null });
+      setFormData({ name: '', email: '', message: '' });
+
+      setTimeout(() => {
+        setStatus((prev) => ({ ...prev, submitted: false }));
+      }, 5000);
+    } catch (error) {
+      console.error('Failed to send email:', error);
+      const message =
+        (typeof error?.text === 'string' && error.text) ||
+        (typeof error?.message === 'string' && error.message) ||
+        'Failed to send message. Please try again.';
+      setStatus({ submitting: false, submitted: false, error: message });
+    }
   };
 
   const inputClasses =

@@ -3,23 +3,25 @@ import SectionHeading from './ui/SectionHeading.jsx';
 
 const education = [
   {
-    institution:
-      "Noida Institute Of Engineering and Technology, Greater Noida",
-    degree: "Bachelor of Engineering",
-    field: "Computer Science and Engineering",
-    period: "2023-2027",
+    institution: 'Noida Institute of Engineering and Technology (NIET)',
+    degree: 'B.Tech in Computer Science and Engineering',
+    field: '',
+    period: '2023-2027',
+    score: { value: '8.84', suffix: '/ 10', label: 'CGPA' },
   },
   {
-    institution: "M.G Public School, Muzaffarnagar",
-    degree: "Senior Secondary Certificate (Class XII)",
-    field: "Science (PCM)",
-    period: "2022-2023",
+    institution: 'M.G. Public School',
+    degree: 'CBSE Class XII',
+    field: 'Science (PCM)',
+    period: '2022-2023',
+    score: { value: '82.2', suffix: '%', label: 'Percentage' },
   },
   {
-    institution: "M.G Public School, Muzaffarnagar",
-    degree: "Secondary School Certificate (Class X)",
-    field: "General Studies",
-    period: "2020-2021",
+    institution: 'M.G. Public School',
+    degree: 'CBSE Class X',
+    field: 'General Studies',
+    period: '2020-2021',
+    score: { value: '72', suffix: '%', label: 'Percentage' },
   },
 ];
 
@@ -65,17 +67,36 @@ const Education = () => {
                       className="absolute -left-[35px] top-7 w-3 h-3 rounded-full bg-primary border-2 border-brand"
                       aria-hidden="true"
                     />
-                    <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
-                      <h4 className="text-base font-semibold tracking-tight text-accent leading-snug">
-                        {edu.institution}
-                      </h4>
-                      <span className="shrink-0 font-mono text-xs text-brand">
-                        {edu.period}
-                      </span>
+                    <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                          <h4 className="text-base font-semibold tracking-tight text-accent leading-snug">
+                            {edu.institution}
+                          </h4>
+                          <span className="font-mono text-xs text-muted">
+                            {edu.period}
+                          </span>
+                        </div>
+                        <p className="mt-2 text-sm text-muted">
+                          {edu.degree}
+                          {edu.field ? ` · ${edu.field}` : ''}
+                        </p>
+                      </div>
+
+                      <div className="shrink-0 self-start sm:text-right">
+                        <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted">
+                          {edu.score.label}
+                        </p>
+                        <p className="mt-1 flex items-baseline gap-1 sm:justify-end">
+                          <span className="text-2xl sm:text-[1.65rem] font-semibold tracking-tight text-brand tabular-nums">
+                            {edu.score.value}
+                          </span>
+                          <span className="font-mono text-xs text-muted">
+                            {edu.score.suffix}
+                          </span>
+                        </p>
+                      </div>
                     </div>
-                    <p className="mt-2 text-sm text-muted">
-                      {edu.degree} {edu.field && `- ${edu.field}`}
-                    </p>
                   </div>
                 </Reveal>
               ))}

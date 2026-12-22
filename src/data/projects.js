@@ -124,8 +124,8 @@ export const projects = [
     description:
       'A real-time video communication platform built using WebRTC and Socket.io that enables seamless peer-to-peer video calls with low latency. Meetify supports secure room-based meetings, real-time audio/video streaming, and instant signaling for connection setup. The application is designed with a scalable backend and a responsive frontend, delivering a smooth and reliable virtual meeting experience similar to modern video conferencing tools.',
     tech: ['WebRTC', 'React.js', 'Node.js', 'Express.js', 'Socket.io'],
-    image: '/images/meetify-preview.png',
-    githubUrl: null,
+    image: '/images/nestora-preview.png',
+    githubUrl: 'https://github.com/Rajan048/Meetify-Video-Call.git',
     liveUrl: 'https://meetify-vfsr.onrender.com',
     gallery: [],
     highlights: [
@@ -229,8 +229,8 @@ export const projects = [
     description:
       'A comprehensive gamified learning platform designed to improve educational accessibility in rural and low-connectivity regions. The system supports multilingual content delivery, offline-first learning with data synchronization, and interactive educational games. It enables students to track progress through points, badges, and leaderboards, while educators can manage courses, lessons, and analytics through a centralized dashboard. Built with a scalable backend to support real-world deployment in resource-constrained environments.',
     tech: ['Django', 'Django REST Framework', 'Python', 'PostgreSQL', 'HTML', 'CSS', 'JavaScript'],
-    image: '/images/rural-learning-preview.png',
-    githubUrl: null,
+    image: '/images/nestora-preview.png',
+    githubUrl: 'https://github.com/Rajan048/Gamified-E-Learning.git',
     liveUrl: 'https://sih-project-f80o.onrender.com',
     gallery: [],
     highlights: [
@@ -359,7 +359,7 @@ export const projects = [
       'OCR'
     ],
 
-    image: '/images/scorely-preview.png',
+    image: '/images/nestora-preview.png',
     githubUrl: 'https://github.com/Rajan048/scorly',
     liveUrl: 'https://github.com/Rajan048/scorly',
     gallery: [],
@@ -531,184 +531,222 @@ export const projects = [
       }
     ]
   },
-  // {
-  //   slug: 'Scorely',
-  //   number: '04',
-  //   title: 'Scorely - AI-based answer sheet evaulation system',
-  //   shortName: 'Scorely',
-  //   tagline: 'A lightweight AI-powered chat interface for instant, context-aware responses.',
-  //   category: 'AI-Powered Application',
-  //   description:
-  //     'An AI-powered conversational chatbot designed to provide instant, context-aware responses through a clean and interactive web interface. Reboot AI enables users to ask questions, seek assistance, and receive intelligent replies in real time. The system integrates modern AI APIs for natural language understanding while maintaining a lightweight frontend and efficient backend architecture, making it suitable for educational, productivity, and support use cases.',
-  //   tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'AI API'],
-  //   image: '/images/rebootai-preview.png',
-  //   githubUrl: 'https://github.com/Rajan048/RebootAIChatBot',
-  //   liveUrl: null,
-  //   gallery: [],
-  //   highlights: [
-  //     'Real-time AI-powered conversational responses',
-  //     'Clean and responsive chat interface',
-  //     'Efficient request–response handling with backend integration',
-  //     'Designed for extensibility across multiple use cases',
-  //     'Lightweight and fast user experience',
-  //     'Practical implementation of AI-driven user interaction',
-  //   ],
-  //   overview: {
-  //     what:
-  //       'Reboot AI is a conversational chatbot web application that delivers instant, context-aware replies through an interactive chat interface.',
-  //     why:
-  //       'It was built to make AI assistance practical and accessible for educational, productivity, and support use cases without a heavy client or server footprint.',
-  //     problem:
-  //       'Users need real-time answers to questions in an approachable interface, while the application must handle AI API communication efficiently on the backend.',
-  //     audience:
-  //       'Users looking for quick, context-aware assistance in educational, productivity, and support scenarios.',
-  //   },
-  //   features: [
-  //     {
-  //       title: 'Real-Time Conversational Replies',
-  //       description:
-  //         'Ask questions and receive instant, context-aware responses powered by an AI API.',
-  //     },
-  //     {
-  //       title: 'Interactive Chat Interface',
-  //       description:
-  //         'A clean, responsive web interface designed for straightforward conversation.',
-  //     },
-  //     {
-  //       title: 'Backend API Integration',
-  //       description:
-  //         'Efficient request–response handling between the browser client and the AI service.',
-  //     },
-  //     {
-  //       title: 'Lightweight & Extensible',
-  //       description:
-  //         'A lightweight architecture built to be extended across different assistance use cases.',
-  //     },
-  //   ],
-  //   techStack: {
-  //     Frontend: ['HTML', 'CSS', 'JavaScript'],
-  //     Backend: ['Node.js', 'Express.js'],
-  //     'Other Tools & Services': ['AI API (natural language understanding)'],
-  //   },
-  //   implementation: [
-  //     {
-  //       title: 'Client–Server Flow',
-  //       description:
-  //         'A lightweight HTML, CSS, and JavaScript frontend sends user messages to a Node.js and Express.js backend.',
-  //     },
-  //     {
-  //       title: 'AI API Integration',
-  //       description:
-  //         'The backend handles requests to an AI API for natural language understanding and returns contextual responses to the chat UI.',
-  //     },
-  //     {
-  //       title: 'Extensible Architecture',
-  //       description:
-  //         'Efficient request–response handling keeps the application lightweight while supporting extension to multiple conversational use cases.',
-  //     },
-  //   ],
-  //   challenges: [
-  //     {
-  //       challenge: 'Delivering responsive conversational replies',
-  //       solution:
-  //         'Integrated an AI API through an efficient backend request–response flow for real-time responses.',
-  //     },
-  //     {
-  //       challenge: 'Keeping the application lightweight',
-  //       solution:
-  //         'Used a minimal HTML/CSS/JavaScript frontend with a focused Express.js backend.',
-  //     },
-  //   ],
-  // },
   {
-    slug: 'tomato',
+    slug: 'eagleeye',
     number: '05',
-    title: 'Tomato - Online Food Delivery Platform',
-    shortName: 'Tomato',
-    tagline: 'Browse restaurants, build a cart, and place food orders in a full-stack web application.',
-    category: 'Full-Stack Web Application',
+    title: 'EagleEye - Autonomous CI/CD Healing Agent',
+    shortName: 'EagleEye',
+    tagline: 'An AI-powered autonomous agent that detects, diagnoses, and fixes CI/CD pipeline failures.',
+    category: 'AI-Powered DevOps Application',
+
     description:
-      'A full-stack food delivery web application that allows users to browse restaurants, explore menus, add items to cart, and place orders seamlessly. The platform focuses on a responsive user experience with responsive design, and secure order handling. Built with a modular architecture, Tomato demonstrates end-to-end development skills, from frontend UI design to backend API integration and database management.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
-    image: '/images/food-delivery-preview.png',
-    githubUrl: 'https://github.com/Rajan048/food-delivery',
+      'EagleEye is an AI-powered autonomous CI/CD healing platform designed to detect, diagnose, and automatically resolve software pipeline failures. It analyzes GitHub repositories, identifies programming languages and test commands, executes tests inside isolated Docker environments, and classifies errors using intelligent failure detection. Integrated with NVIDIA Qwen 2.5 Coder, the platform generates code corrections, applies patches, commits changes to dedicated Git branches, and monitors GitHub Actions for successful execution. Its multi-agent architecture automates repetitive debugging tasks and helps developers maintain reliable CI/CD pipelines with minimal manual intervention.',
+
+    tech: [
+      'Next.js',
+      'React.js',
+      'TypeScript',
+      'Tailwind CSS',
+      'Node.js',
+      'Express.js',
+      'NVIDIA Qwen 2.5 Coder',
+      'Docker',
+      'GitHub API',
+      'Octokit',
+      'Zustand'
+    ],
+
+    image: '/images/nestora-preview.png',
+    githubUrl: 'https://github.com/Rajan048/CI-CD-Healing-Agent.git',
     liveUrl: null,
     gallery: [],
+
     highlights: [
-      'Restaurant and menu browsing system',
-      'Order placement and tracking flow',
-      'Responsive UI for desktop devices',
-      'Backend APIs for orders and data handling',
-      'Scalable architecture for real-world food delivery use cases',
+      'Autonomous detection and diagnosis of CI/CD pipeline failures',
+      'Multi-agent architecture for repository analysis and failure resolution',
+      'Automated test execution inside isolated Docker containers',
+      'Regex-based failure classification across multiple error categories',
+      'AI-powered code fix generation using NVIDIA Qwen 2.5 Coder',
+      'Automatic code patching and Git branch management',
+      'GitHub integration for commits, pushes, and workflow monitoring',
+      'Real-time execution progress through Server-Sent Events',
+      'Configurable retry mechanism for iterative error resolution',
+      'Interactive dashboard for monitoring healing runs and results'
     ],
+
     overview: {
       what:
-        'Tomato is a full-stack food delivery application where users browse restaurants and menus, add items to a cart, and place and track orders.',
+        'EagleEye CI is an autonomous CI/CD healing platform that analyzes GitHub repositories, executes tests, identifies pipeline failures, generates AI-powered code fixes, and attempts to restore successful pipeline execution.',
+
       why:
-        'It was built as an end-to-end application demonstrating frontend design, backend API integration, and database management in a modular architecture.',
+        'It was developed to reduce repetitive debugging and manual intervention in software development workflows by automating failure detection, code correction, and CI/CD recovery.',
+
       problem:
-        'Ordering food online requires a cohesive flow from discovering restaurants and menus through cart management to secure order placement and tracking.',
+        'CI/CD pipeline failures caused by syntax errors, dependency conflicts, incorrect configurations, and failing tests require developers to manually inspect logs, identify problems, modify code, and rerun pipelines. EagleEye CI automates this process through repository analysis, Docker-based testing, AI-generated fixes, and GitHub integration.',
+
       audience:
-        'Customers browsing restaurants, exploring menus, and placing food orders.',
+        'Software developers, DevOps engineers, development teams, and organizations looking to automate debugging workflows and improve CI/CD pipeline reliability.'
     },
+
     features: [
       {
-        title: 'Restaurant & Menu Browsing',
+        title: 'Automated Repository Analysis',
         description:
-          'Browse available restaurants and explore their menus in one application.',
+          'Clones GitHub repositories, detects supported programming languages, identifies dependency files, and automatically determines installation and test execution commands.'
       },
       {
-        title: 'Cart & Order Placement',
+        title: 'Docker-Based Test Execution',
         description:
-          'Add menu items to a cart and place orders through a tracked ordering flow.',
+          'Runs project tests inside isolated Docker containers with restricted network access, resource limits, and controlled filesystem permissions.'
       },
       {
-        title: 'Order & Data APIs',
+        title: 'Intelligent Failure Classification',
         description:
-          'Backend APIs handle order creation and application data.',
+          'Analyzes test execution output using regex-based classification to identify syntax, logic, linting, type, import, and indentation-related failures.'
       },
       {
-        title: 'Responsive Desktop UI',
+        title: 'AI-Powered Code Fix Generation',
         description:
-          'A responsive interface designed for desktop browsing and ordering.',
+          'Integrates NVIDIA Qwen 2.5 Coder through its API to analyze failing source files and generate corrected code automatically.'
       },
+      {
+        title: 'Automated Git Operations',
+        description:
+          'Applies generated patches, creates dedicated fix branches, commits changes, and pushes corrected code to GitHub without modifying the main branch.'
+      },
+      {
+        title: 'CI/CD Retry & Verification',
+        description:
+          'Repeats the testing and fixing process within a configurable retry limit and monitors GitHub Actions to verify pipeline execution.'
+      },
+      {
+        title: 'Real-Time Monitoring Dashboard',
+        description:
+          'Provides an interactive dashboard with execution statistics, failure reports, applied fixes, and a detailed CI/CD execution timeline.'
+      },
+      {
+        title: 'Live Execution Updates',
+        description:
+          'Uses Server-Sent Events to stream agent progress and execution events to the frontend while a healing run is active.'
+      }
     ],
+
     techStack: {
-      Frontend: ['HTML', 'CSS', 'JavaScript'],
-      Backend: ['Node.js', 'Express.js'],
-      Database: ['MongoDB'],
-      'Other Tools & Services': ['Backend APIs for orders and data handling'],
+      Frontend: [
+        'Next.js 14',
+        'React.js',
+        'TypeScript',
+        'Tailwind CSS',
+        'Zustand',
+        'Lucide React'
+      ],
+
+      Backend: [
+        'Node.js',
+        'TypeScript',
+        'Express.js 5',
+        'REST APIs',
+        'Axios'
+      ],
+
+      'AI & Automation': [
+        'NVIDIA Qwen 2.5 Coder 32B',
+        'LLM API Integration',
+        'Regex-Based Failure Classification',
+        'Multi-Agent Architecture',
+        'Automated Code Correction'
+      ],
+
+      'DevOps & Integrations': [
+        'Docker',
+        'Git',
+        'GitHub API',
+        'Octokit',
+        'GitHub Actions',
+        'simple-git',
+        'Server-Sent Events'
+      ],
+
+      'Other Tools & Services': [
+        'dotenv',
+        'Railway',
+        'Structured Logging',
+        'Retry Mechanism'
+      ]
     },
+
     implementation: [
       {
-        title: 'Modular Full-Stack Setup',
+        title: 'Multi-Agent Architecture',
         description:
-          'An HTML, CSS, and JavaScript frontend communicates with Node.js and Express.js APIs, with MongoDB handling data storage.',
+          'Developed a modular agent architecture consisting of RepoAnalyzerAgent for repository inspection, FailureClassifierAgent for identifying errors, FixGeneratorAgent for generating AI-powered corrections, and an Orchestrator for coordinating the complete healing workflow.'
       },
       {
-        title: 'Order Handling',
+        title: 'Repository Analysis & Test Execution',
         description:
-          'Backend APIs support the order placement and tracking flow along with restaurant and menu data.',
+          'Uses simple-git to clone repositories, detect supported programming languages, and determine dependency installation and test commands. DockerService executes tests inside isolated containers with security and resource restrictions.'
       },
       {
-        title: 'Database Management',
+        title: 'Failure Detection & Classification',
         description:
-          'MongoDB stores application data supporting restaurant browsing and order operations.',
+          'Implements a regex-based failure classification engine with multiple error patterns to identify linting, syntax, logic, type, import, and indentation-related issues from raw test output.'
       },
+      {
+        title: 'LLM-Based Code Correction',
+        description:
+          'Integrates NVIDIA Qwen 2.5 Coder 32B through an API to analyze source files and generate corrected code. Includes response validation, output sanitization, and retry handling for reliable fix generation.'
+      },
+      {
+        title: 'Automated GitHub Integration',
+        description:
+          'Uses Octokit and simple-git to manage repository operations, create dedicated AI fix branches, apply patches, commit and push changes, and interact with GitHub Actions workflows.'
+      },
+      {
+        title: 'Orchestration & Retry Pipeline',
+        description:
+          'Coordinates the complete process through an iterative healing loop: repository cloning, Docker-based testing, failure classification, AI fix generation, patch application, Git operations, and subsequent verification.'
+      },
+      {
+        title: 'Real-Time Dashboard & Monitoring',
+        description:
+          'Built a Next.js dashboard using Zustand for application state management. Displays execution statistics, detected failures, generated fixes, and CI/CD timelines, with Server-Sent Events for live progress updates.'
+      }
     ],
+
     challenges: [
       {
-        challenge: 'Connecting browsing, cart, and order data',
+        challenge: 'Identifying different types of failures from raw test output',
         solution:
-          'Used a modular frontend and Express.js APIs backed by MongoDB for consistent data handling.',
+          'Developed a regex-based failure classification engine with multiple patterns to recognize common programming and testing errors and extract relevant file and line information.'
       },
       {
-        challenge: 'Keeping the ordering flow clear',
+        challenge: 'Generating accurate code corrections automatically',
         solution:
-          'Structured the UI around restaurant discovery, menu browsing, cart selection, and order placement.',
+          'Integrated NVIDIA Qwen 2.5 Coder 32B to analyze failing source files and generate corrected code, with response sanitization and retry mechanisms.'
       },
+      {
+        challenge: 'Executing untrusted repository code safely',
+        solution:
+          'Implemented Docker-based sandboxed test execution with disabled network access, memory and CPU limits, read-only filesystem restrictions, and controlled writable directories.'
+      },
+      {
+        challenge: 'Managing repeated failures during automated healing',
+        solution:
+          'Implemented an orchestrator-driven retry loop that repeats testing, failure classification, fix generation, and verification until tests pass or the configured retry limit is reached.'
+      },
+      {
+        challenge: 'Preventing automated changes from affecting the main branch',
+        solution:
+          'Implemented dedicated AI fix branches and automated Git operations to isolate generated changes before pushing them to GitHub.'
+      },
+      {
+        challenge: 'Providing visibility into long-running agent operations',
+        solution:
+          'Integrated Server-Sent Events and an interactive dashboard to stream execution progress, display healing timelines, and monitor generated fixes in real time.'
+      }
     ],
   },
+
 ];
 
 export const getProjectBySlug = (slug) =>
