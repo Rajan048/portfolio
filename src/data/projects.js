@@ -4,7 +4,7 @@
 
 export const projects = [
   {
-    slug: 'wanderlust',
+    slug: 'nestora',
     number: '01',
     title: 'Nestora - Travel & Stay Booking Platform',
     shortName: 'Nestora',
@@ -14,8 +14,8 @@ export const projects = [
       'A full-stack travel accommodation platform that enables users to explore destinations, view detailed property listings, and book stays seamlessly. The platform features secure user authentication, interactive maps for location-based discovery, dynamic pricing, and a responsive UI. Wanderlust focuses on delivering a smooth booking experience while ensuring scalability, performance, and real-world usability.',
     tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB', 'Cloudinary'],
     image: '/images/nestora-preview.png',
-    githubUrl: 'https://github.com/Rajan048/wander',
-    liveUrl: null,
+    githubUrl: 'https://github.com/Rajan048/nestora',
+    liveUrl: 'https://nestorax.vercel.app/',
     gallery: [],
     highlights: [
       'User authentication and role-based access control',
@@ -336,94 +336,290 @@ export const projects = [
     ],
   },
   {
-    slug: 'reboot-ai',
+    slug: 'Scorely',
     number: '04',
-    title: 'Reboot AI – Intelligent Chatbot Assistant',
-    shortName: 'Reboot AI',
-    tagline: 'A lightweight AI-powered chat interface for instant, context-aware responses.',
+    title: 'Scorely - AI-Based Answer Sheet Evaluation System',
+    shortName: 'Scorely',
+    tagline: 'Automating answer sheet evaluation with AI, OCR, and semantic intelligence.',
     category: 'AI-Powered Application',
+
     description:
-      'An AI-powered conversational chatbot designed to provide instant, context-aware responses through a clean and interactive web interface. Reboot AI enables users to ask questions, seek assistance, and receive intelligent replies in real time. The system integrates modern AI APIs for natural language understanding while maintaining a lightweight frontend and efficient backend architecture, making it suitable for educational, productivity, and support use cases.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'AI API'],
-    image: '/images/rebootai-preview.png',
-    githubUrl: 'https://github.com/Rajan048/RebootAIChatBot',
-    liveUrl: null,
-    gallery: [],
-    highlights: [
-      'Real-time AI-powered conversational responses',
-      'Clean and responsive chat interface',
-      'Efficient request–response handling with backend integration',
-      'Designed for extensibility across multiple use cases',
-      'Lightweight and fast user experience',
-      'Practical implementation of AI-driven user interaction',
+      'Scorely is an AI-powered answer sheet evaluation system designed to automate examination paper checking using artificial intelligence, OCR, and semantic similarity analysis. It extracts questions from question papers, generates AI-powered reference answers, processes scanned and handwritten student answer sheets, and evaluates responses through a hybrid evaluation approach. The platform provides dedicated teacher and administrator dashboards, secure role-based access, and detailed evaluation reports, helping educational institutions reduce manual checking efforts and improve assessment efficiency.',
+
+    tech: [
+      'React.js',
+      'JavaScript',
+      'Tailwind CSS',
+      'Python',
+      'FastAPI',
+      'MongoDB',
+      'Google Gemini 2.5 Flash',
+      'Sentence Transformers',
+      'JWT',
+      'OCR'
     ],
+
+    image: '/images/scorely-preview.png',
+    githubUrl: 'https://github.com/Rajan048/scorly',
+    liveUrl: 'https://github.com/Rajan048/scorly',
+    gallery: [],
+
+    highlights: [
+      'AI-powered automatic answer sheet evaluation',
+      'Automated question extraction and reference answer generation',
+      'OCR-based extraction from scanned and handwritten answer sheets',
+      'Hybrid evaluation using semantic similarity and keyword matching',
+      'Secure JWT authentication with role-based access control',
+      'Dedicated teacher and administrator dashboards',
+      'Automated marks calculation and evaluation reports',
+      'MongoDB-based storage and asynchronous database operations'
+    ],
+
     overview: {
       what:
-        'Reboot AI is a conversational chatbot web application that delivers instant, context-aware replies through an interactive chat interface.',
+        'Scorely is an AI-powered examination evaluation platform that automates answer sheet checking using OCR, AI-generated reference answers, and semantic similarity analysis.',
+
       why:
-        'It was built to make AI assistance practical and accessible for educational, productivity, and support use cases without a heavy client or server footprint.',
+        'It was developed to reduce the time and manual effort involved in traditional examination evaluation while making the assessment process more efficient and consistent.',
+
       problem:
-        'Users need real-time answers to questions in an approachable interface, while the application must handle AI API communication efficiently on the backend.',
+        'Manual answer sheet checking is time-consuming and requires teachers to evaluate every response individually. Scorely automates question extraction, answer processing, response comparison, and marks calculation using AI-driven evaluation techniques.',
+
       audience:
-        'Users looking for quick, context-aware assistance in educational, productivity, and support scenarios.',
+        'Teachers, educational institutions, and administrators looking to automate examination evaluation, simplify assessment workflows, and monitor student performance.'
     },
+
     features: [
       {
-        title: 'Real-Time Conversational Replies',
+        title: 'AI-Powered Answer Evaluation',
         description:
-          'Ask questions and receive instant, context-aware responses powered by an AI API.',
+          'Automatically evaluates student responses by comparing them with AI-generated reference answers using semantic similarity, keyword matching, numerical validation, and exact matching.'
       },
       {
-        title: 'Interactive Chat Interface',
+        title: 'Automated Question Extraction',
         description:
-          'A clean, responsive web interface designed for straightforward conversation.',
+          'Processes uploaded question papers, extracts questions and marks using AI, and generates reference answers for automated assessment.'
       },
       {
-        title: 'Backend API Integration',
+        title: 'OCR-Based Answer Sheet Processing',
         description:
-          'Efficient request–response handling between the browser client and the AI service.',
+          'Extracts text from scanned PDFs and answer sheet images using PDF processing and AI-powered vision models, including support for handwritten responses.'
       },
       {
-        title: 'Lightweight & Extensible',
+        title: 'Hybrid Semantic Evaluation',
         description:
-          'A lightweight architecture built to be extended across different assistance use cases.',
+          'Combines Sentence Transformers-based semantic similarity with keyword overlap, numerical matching, and unit normalization to evaluate answers more effectively.'
       },
+      {
+        title: 'Role-Based Authentication',
+        description:
+          'Provides secure authentication using JWT and bcrypt password hashing, with separate access permissions for teachers and administrators.'
+      },
+      {
+        title: 'Teacher & Admin Dashboards',
+        description:
+          'Provides dedicated dashboards for managing teachers, subjects, question papers, answer sheets, evaluation results, and performance reports.'
+      },
+      {
+        title: 'Automated Marks & Reports',
+        description:
+          'Calculates marks based on evaluation results and maintains assessment records for reviewing student performance.'
+      }
     ],
+
     techStack: {
-      Frontend: ['HTML', 'CSS', 'JavaScript'],
-      Backend: ['Node.js', 'Express.js'],
-      'Other Tools & Services': ['AI API (natural language understanding)'],
+      Frontend: [
+        'React.js',
+        'JavaScript',
+        'Tailwind CSS',
+        'Axios',
+        'React Router',
+        'Vite',
+        'Lucide React'
+      ],
+
+      Backend: [
+        'Python',
+        'FastAPI',
+        'REST APIs',
+        'JWT Authentication',
+        'Bcrypt'
+      ],
+
+      Database: [
+        'MongoDB',
+        'Motor'
+      ],
+
+      'AI & Machine Learning': [
+        'Google Gemini 2.5 Flash',
+        'OpenAI API',
+        'NVIDIA AI API',
+        'Sentence Transformers',
+        'Semantic Similarity Analysis',
+        'AI-Powered OCR'
+      ],
+
+      'Other Tools & Services': [
+        'PyMuPDF',
+        'PDFPlumber',
+        'SMTP Email Service',
+        'EmailJS',
+        'Git',
+        'GitHub'
+      ]
     },
+
     implementation: [
       {
-        title: 'Client–Server Flow',
+        title: 'Client-Server Architecture',
         description:
-          'A lightweight HTML, CSS, and JavaScript frontend sends user messages to a Node.js and Express.js backend.',
+          'Developed a React and TypeScript frontend connected to a Python FastAPI backend through REST APIs. MongoDB with Beanie ODM and Motor handles asynchronous data storage and retrieval.'
       },
       {
-        title: 'AI API Integration',
+        title: 'AI-Based Question Processing',
         description:
-          'The backend handles requests to an AI API for natural language understanding and returns contextual responses to the chat UI.',
+          'Processes uploaded question papers, extracts questions and marks, and generates reference answers using integrated AI APIs.'
       },
       {
-        title: 'Extensible Architecture',
+        title: 'OCR & Answer Extraction',
         description:
-          'Efficient request–response handling keeps the application lightweight while supporting extension to multiple conversational use cases.',
+          'Uses PyMuPDF and PDFPlumber for document processing and AI-powered vision models for extracting text from scanned and handwritten answer sheets. Extracted responses are mapped to their corresponding questions.'
       },
+      {
+        title: 'Hybrid Answer Evaluation',
+        description:
+          'Implements a hybrid evaluation pipeline combining keyword overlap, exact matching, numerical validation, unit normalization, and Sentence Transformers-based semantic similarity to calculate evaluation scores and award marks.'
+      },
+      {
+        title: 'Secure Authentication & Authorization',
+        description:
+          'Implements JWT-based authentication, bcrypt password hashing, and role-based access control to maintain separate permissions for teachers and administrators.'
+      },
+      {
+        title: 'Database & Performance Reporting',
+        description:
+          'Stores user details, question papers, and evaluation records in MongoDB while providing dashboards and reports to monitor examination and student performance.'
+      }
     ],
+
     challenges: [
       {
-        challenge: 'Delivering responsive conversational replies',
+        challenge: 'Evaluating answers with different wording but similar meaning',
         solution:
-          'Integrated an AI API through an efficient backend request–response flow for real-time responses.',
+          'Integrated Sentence Transformers-based semantic similarity with keyword matching and exact-answer comparison to identify conceptually similar student responses.'
       },
       {
-        challenge: 'Keeping the application lightweight',
+        challenge: 'Extracting answers from scanned and handwritten answer sheets',
         solution:
-          'Used a minimal HTML/CSS/JavaScript frontend with a focused Express.js backend.',
+          'Integrated PDF processing libraries and AI-powered vision models to extract text from scanned documents and handwritten answer sheets.'
       },
-    ],
+      {
+        challenge: 'Matching student responses with the correct examination questions',
+        solution:
+          'Developed an AI-powered answer extraction and mapping pipeline with regex-based fallback processing to associate extracted responses with their corresponding questions.'
+      },
+      {
+        challenge: 'Managing secure access for different application users',
+        solution:
+          'Implemented JWT authentication, bcrypt password hashing, and role-based authorization to provide separate access for teachers and administrators.'
+      },
+      {
+        challenge: 'Reducing manual examination evaluation time',
+        solution:
+          'Automated question extraction, reference answer generation, answer parsing, semantic comparison, and marks calculation through an integrated AI-powered evaluation pipeline.'
+      }
+    ]
   },
+  // {
+  //   slug: 'Scorely',
+  //   number: '04',
+  //   title: 'Scorely - AI-based answer sheet evaulation system',
+  //   shortName: 'Scorely',
+  //   tagline: 'A lightweight AI-powered chat interface for instant, context-aware responses.',
+  //   category: 'AI-Powered Application',
+  //   description:
+  //     'An AI-powered conversational chatbot designed to provide instant, context-aware responses through a clean and interactive web interface. Reboot AI enables users to ask questions, seek assistance, and receive intelligent replies in real time. The system integrates modern AI APIs for natural language understanding while maintaining a lightweight frontend and efficient backend architecture, making it suitable for educational, productivity, and support use cases.',
+  //   tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'Express.js', 'AI API'],
+  //   image: '/images/rebootai-preview.png',
+  //   githubUrl: 'https://github.com/Rajan048/RebootAIChatBot',
+  //   liveUrl: null,
+  //   gallery: [],
+  //   highlights: [
+  //     'Real-time AI-powered conversational responses',
+  //     'Clean and responsive chat interface',
+  //     'Efficient request–response handling with backend integration',
+  //     'Designed for extensibility across multiple use cases',
+  //     'Lightweight and fast user experience',
+  //     'Practical implementation of AI-driven user interaction',
+  //   ],
+  //   overview: {
+  //     what:
+  //       'Reboot AI is a conversational chatbot web application that delivers instant, context-aware replies through an interactive chat interface.',
+  //     why:
+  //       'It was built to make AI assistance practical and accessible for educational, productivity, and support use cases without a heavy client or server footprint.',
+  //     problem:
+  //       'Users need real-time answers to questions in an approachable interface, while the application must handle AI API communication efficiently on the backend.',
+  //     audience:
+  //       'Users looking for quick, context-aware assistance in educational, productivity, and support scenarios.',
+  //   },
+  //   features: [
+  //     {
+  //       title: 'Real-Time Conversational Replies',
+  //       description:
+  //         'Ask questions and receive instant, context-aware responses powered by an AI API.',
+  //     },
+  //     {
+  //       title: 'Interactive Chat Interface',
+  //       description:
+  //         'A clean, responsive web interface designed for straightforward conversation.',
+  //     },
+  //     {
+  //       title: 'Backend API Integration',
+  //       description:
+  //         'Efficient request–response handling between the browser client and the AI service.',
+  //     },
+  //     {
+  //       title: 'Lightweight & Extensible',
+  //       description:
+  //         'A lightweight architecture built to be extended across different assistance use cases.',
+  //     },
+  //   ],
+  //   techStack: {
+  //     Frontend: ['HTML', 'CSS', 'JavaScript'],
+  //     Backend: ['Node.js', 'Express.js'],
+  //     'Other Tools & Services': ['AI API (natural language understanding)'],
+  //   },
+  //   implementation: [
+  //     {
+  //       title: 'Client–Server Flow',
+  //       description:
+  //         'A lightweight HTML, CSS, and JavaScript frontend sends user messages to a Node.js and Express.js backend.',
+  //     },
+  //     {
+  //       title: 'AI API Integration',
+  //       description:
+  //         'The backend handles requests to an AI API for natural language understanding and returns contextual responses to the chat UI.',
+  //     },
+  //     {
+  //       title: 'Extensible Architecture',
+  //       description:
+  //         'Efficient request–response handling keeps the application lightweight while supporting extension to multiple conversational use cases.',
+  //     },
+  //   ],
+  //   challenges: [
+  //     {
+  //       challenge: 'Delivering responsive conversational replies',
+  //       solution:
+  //         'Integrated an AI API through an efficient backend request–response flow for real-time responses.',
+  //     },
+  //     {
+  //       challenge: 'Keeping the application lightweight',
+  //       solution:
+  //         'Used a minimal HTML/CSS/JavaScript frontend with a focused Express.js backend.',
+  //     },
+  //   ],
+  // },
   {
     slug: 'tomato',
     number: '05',
