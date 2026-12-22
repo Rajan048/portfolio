@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-primary: 14 15 18;
+  --color-secondary: 21 23 27;
+  --color-surface: 27 29 34;
+  --color-accent: 242 244 247;
+  --color-muted: 148 154 164;
+  --color-light: 214 219 226;
+  --color-brand: 134 152 248;
+  --color-on-brand: 14 15 18;
+
+  --scrollbar-thumb: #3a3d45;
+  --scrollbar-track: #0e0f12;
+  --glass-bg: rgba(21, 23, 27, 0.82);
+  --dot-color: rgb(255 255 255 / 0.055);
+  --color-success: 134 239 172;
+  --color-error: 252 165 165;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-primary: 253 253 252;
+  --color-secondary: 245 246 248;
+  --color-surface: 255 255 255;
+  --color-accent: 22 24 29;
+  --color-muted: 98 104 114;
+  --color-light: 34 37 43;
+  --color-brand: 79 70 229;
+  --color-on-brand: 255 255 255;
+
+  --scrollbar-thumb: #cfd3da;
+  --scrollbar-track: #fdfdfc;
+  --glass-bg: rgba(253, 253, 252, 0.86);
+  --dot-color: rgb(22 24 29 / 0.06);
+  --color-success: 21 128 61;
+  --color-error: 185 28 28;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+
+  body {
+    @apply bg-primary text-accent font-sans antialiased;
+    line-height: 1.65;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  ::selection {
+    background-color: rgb(var(--color-brand) / 0.25);
+    color: rgb(var(--color-accent));
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--color-brand) / 0.75);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb);
+    border-radius: 4px;
+  }
+}
+
+/* Smooth cross-theme color transition without interfering with motion animations */
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition-property: background-color, color, border-color, fill, stroke, box-shadow !important;
+  transition-duration: 300ms !important;
+  transition-timing-function: ease !important;
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-6xl mx-auto px-5 sm:px-8;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium rounded-lg transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply bg-brand shadow-sm hover:bg-brand/90 hover:shadow-md active:scale-[0.98];
+    color: rgb(var(--color-on-brand));
+  }
+
+  .btn-outline {
+    @apply border border-light/20 text-accent hover:border-light/40 hover:bg-light/5 active:scale-[0.98];
+  }
+
+  .surface-card {
+    @apply bg-surface border border-light/10 rounded-xl shadow-card;
+  }
+
+  .eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.2em] text-brand;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-light/10;
+  }
+
+  .glass-nav {
+    background: var(--glass-bg);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .dot-grid {
+    background-image: radial-gradient(var(--dot-color) 1px, transparent 1px);
+    background-size: 26px 26px;
+  }
+
+  /* Resume CTA button */
+  .nothing-btn {
+    @apply inline-flex items-center gap-2.5 px-5 py-3 border border-light/20 rounded-lg bg-transparent hover:border-light/40 hover:bg-light/5 transition-all duration-300 font-mono text-xs uppercase tracking-[0.14em];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
